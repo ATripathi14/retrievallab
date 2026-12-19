@@ -95,4 +95,9 @@ The corpus will consist of documentation from open-source libraries whose licens
 
 - Whether Hinglish queries are a large enough problem for developer-docs search is **unproven** until measured.
 - A small evaluation set produces wide confidence intervals. Some comparisons may be inconclusive, and that will be reported as such.
-- Synthetic (LLM-generated) training queries can carry the
+- Synthetic (LLM-generated) training queries can carry the generator's style. Hand-written test queries are the main protection.
+- One domain (developer documentation) and two query languages only.
+
+## License
+
+Code is released under the MIT License (see `LICENSE`). Documentation sources retain their own licenses; see `data/DATA_CARD.md` once it exists.
