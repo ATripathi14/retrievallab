@@ -29,7 +29,7 @@ Everything is designed to run on a CPU-only laptop. Any training uses free GPU n
 ## Roadmap
 
 - [ ] Week 0: literature search, helpers, planning
-- [ ] Week 1: repo structure, text-cleaning utilities, chunking, tests *(in progress)*
+- [x] Week 1: repo structure, text-cleaning utilities, chunking, tests
 - [ ] Week 2: data handling, licensing checks, leakage demo
 - [ ] Week 3: embeddings and semantic search
 - [ ] Week 4: retrieval metrics (coded from scratch), BM25, dense, hybrid
@@ -66,6 +66,7 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install pytest ruff
+pip install -e .
 ```
 
 Dependencies will be pinned in `requirements.txt` as they are added to the project. Until that file exists, install only what the current tests need, as shown above.
