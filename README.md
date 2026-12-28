@@ -28,8 +28,8 @@ Everything is designed to run on a CPU-only laptop. Any training uses free GPU n
 
 ## Roadmap
 
-- [x] Week 0: literature search, helpers, planning
-- [x] Week 1: repo structure, text-cleaning utilities, chunking, tests 
+- [ ] Week 0: literature search, helpers, planning
+- [x] Week 1: repo structure, text-cleaning utilities, chunking, tests
 - [ ] Week 2: data handling, licensing checks, leakage demo
 - [ ] Week 3: embeddings and semantic search
 - [ ] Week 4: retrieval metrics (coded from scratch), BM25, dense, hybrid
